@@ -1,7 +1,7 @@
 :markdown
-  You can specify the Python version to run by adding a `runtime.txt` file.
+  The `heroku-24` platform does not include Python 2. If your scraper uses Python 2,
+  port it to Python 3 before switching platforms.
 
-  For example, for Python 2.7.6 put this in `runtime.txt`
-  <pre>
-  python-2.7.6
-  </pre>
+  The [Python template](https://github.com/openaustralia/morph/tree/main/default_files/python/template)
+  specifies a Python 3 version in `.python-version`. Builds can still fail during version selection.
+  See [the Python support issue](https://github.com/openaustralia/morph/issues/1462) for progress.
